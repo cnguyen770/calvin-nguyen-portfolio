@@ -1,0 +1,5 @@
+Drop your resume PDF here as `resume.pdf` (same folder as this file).
+It will be served from https://<your-domain>/resume.pdf and linked
+from the contact section and case-study pages.
+
+Delete this file once you've added yours.
